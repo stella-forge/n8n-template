@@ -1,0 +1,24 @@
+# Credentials (실제 값 포함 파일)
+credentials/*.json
+!credentials/.gitkeep
+
+# 환경변수 (실제 값)
+.env
+.env.local
+.env.production
+
+# 환경변수 템플릿은 포함
+!.env.example
+
+# n8n 로컬 데이터
+.n8n/
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
